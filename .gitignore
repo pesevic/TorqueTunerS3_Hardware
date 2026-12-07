@@ -1,0 +1,13 @@
+fabrication/
+TorqueTunerS3_Hardware-backups/
+production/backups/
+*.json
+*.prl
+*.txt
+*.net
+*.log
+*.kicad_prl
+fp-info-cache
+fp-lib-table
+sym-lib-table
+production/designators.csv
